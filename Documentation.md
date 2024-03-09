@@ -1,5 +1,3 @@
-# Documentation
-
 ## UFT-8 conversion
 If you're facing an issue with special characters in your custom text, consider converting them to UTF-8:
 ```PowerShell
