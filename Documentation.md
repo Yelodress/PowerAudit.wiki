@@ -35,7 +35,7 @@ function Show-CustomProgressBar {
 ```
 
 ## Searching for a specific user/group
-### Specific useror group
+### Specific user or group
 Add this as a new column in `$combinedData`:
 ```PowerShell
 "Specific user" = if (Get-LocalUser -Name "Your username") {"Yes"} else {"No"}
